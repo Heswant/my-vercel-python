@@ -1,0 +1,11 @@
+{
+  "builds": [
+    { "src": "api/*.py", "use": "@vercel/python" }
+  ],
+  "routes": [
+    { "src": "/api/hello", "dest": "api/hello.py" },
+    { "src": "/api/weather", "dest": "api/weather.py" },
+    { "src": "/api/items(.*)", "dest": "api/items.py" },
+    { "src": "/(.*)", "dest": "api/index.py" }
+  ]
+}
